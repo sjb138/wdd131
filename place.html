@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Manila City,Philippines.">
+    <meta name="author" content="Stephen Balboa">
+
+    <title>Manila City, Philippines</title>
+
+    <link rel="stylesheet" href="styles/place.css">
+    <script src="scripts/place.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Manila City, Philippines</h1>
+    </header>
+
+    <main>
+
+         <!-- Hero Image -->
+        <picture class="hero">
+            <source
+                srcset="images/hero-small.webp"
+                media="(max-width: 600px)">
+
+            <img
+                src="images/hero-large.webp"
+                alt="A view of Manila Bay"
+            >
+        </picture>
+
+        <!-- General Information -->
+        <section class="data">
+            <h2>Data</h2>
+
+            <div class="info">
+                <span>Country:</span>
+                <span>Philippines</span>
+            </div>
+
+            <div class="info">
+                <span>Region:</span>
+                <span>Metro Manila</span>
+            </div>
+
+            <div class="info">
+                <span>Province:</span>
+                <span>National Capital Region</span>
+            </div>
+
+            <div class="info">
+                <span>Population:</span>
+                <span>1,909,418</span>
+            </div>
+
+            <div class="info">
+                <span>Language:</span>
+                <span>Tagalog</span>
+            </div>
+
+            <div class="info">
+                <span>Nickname:</span>
+                <span>Pearl of the Orient</span>
+            </div>
+        </section>
+
+
+        <!-- Weather Information -->
+        <section class="weather">
+
+            <h2>Weather</h2>
+
+            <img
+                class="weather-icon"
+                src="images/weather.svg"
+                alt="Partly cloudy"
+            >
+
+            <div class="info">
+                <span>Conditions:</span>
+                <span>Partly Cloudy</span>
+            </div>
+
+            <div class="info">
+                <span>Temperature:</span>
+                <span><span id="temperature">30</span> °C</span>
+            </div>
+
+            <div class="info">
+                <span>Wind Speed:</span>
+                <span><span id="wind-speed">10</span> km/h</span>
+            </div>
+
+            <div class="info">
+                <span>Wind Chill:</span>
+                <span id="wind-chill">N/A</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Stephen Balboa | Manila City, Philippines
+        </p>
+
+        <p>
+            Last Modified:
+            <span id="last-modified"></span>
+        </p>
+
+    </footer>
+
+</body>
+</html>
