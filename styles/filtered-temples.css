@@ -2,7 +2,7 @@
   color-scheme: light;
   --ink: #19332f;
   --ink-soft: #52645f;
-  --blue: #052364;
+  --blue: #001057;
   --paper: #fbfaf7;
   --white: #fff;
   --line: #e5e8e1;
@@ -102,7 +102,7 @@ main {
 
 .eyebrow {
   margin: 0 0 .35rem;
-  color: #65776d;
+  color: #001058;
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .16em;
@@ -181,8 +181,8 @@ figcaption span {
 .site-footer {
   padding: 1.35rem 1rem;
   text-align: center;
-  background: var(--blue);
-  color: var(--white);
+  background: #edf1ec;
+  color: var(--ink);
   font-size: .83rem;
 }
 
@@ -192,11 +192,11 @@ figcaption span {
 
 .footer-divider {
   padding: 0 .25rem;
-  color: #787c90;
+  color: #787a90;
 }
 
 .last-modified {
-  color: var(--white);
+  color: var(--ink-soft);
   font-size: .77rem;
 }
 
@@ -204,58 +204,8 @@ figcaption span {
   *,
   *::before,
   *::after {
-    scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
-  }
-}
-
-@media (min-width: 700px) {
-  .header-inner {
-    min-height: 5rem;
-    padding-inline: 1.75rem;
-    flex-wrap: nowrap;
-  }
-
-  .brand {
-    font-size: 1.55rem;
-  }
-
-  .menu-toggle {
-    display: none;
-  }
-
-  .primary-navigation,
-  .primary-navigation.open {
-    display: flex;
-    flex-basis: auto;
-    flex-direction: row;
-    align-items: center;
-    gap: .35rem;
-    padding: 0;
-  }
-
-  .primary-navigation a {
-    padding: .75rem .85rem;
-  }
-
-  main {
-    width: min(100% - 3rem, 1100px);
-    padding-top: 3.4rem;
-  }
-
-  .page-heading {
-    margin-bottom: 2.35rem;
-  }
-
-  .temple-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.35rem;
-  }
-}
-
-@media (min-width: 1000px) {
-  .temple-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
   }
 }

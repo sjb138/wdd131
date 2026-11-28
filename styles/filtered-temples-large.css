@@ -1,0 +1,50 @@
+@media (min-width: 700px) {
+  .header-inner {
+    min-height: 5rem;
+    padding-inline: 1.75rem;
+    flex-wrap: nowrap;
+  }
+
+  .brand {
+    font-size: 1.55rem;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .primary-navigation,
+  .primary-navigation.open {
+    display: flex;
+    flex-basis: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: .35rem;
+    padding: 0;
+  }
+
+  .primary-navigation a {
+    padding: .75rem .85rem;
+  }
+
+  main {
+    width: min(100% - 3rem, 1100px);
+    padding-top: 3.4rem;
+  }
+
+  .page-heading {
+    margin-bottom: 2.35rem;
+  }
+
+  .temple-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .temple-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
