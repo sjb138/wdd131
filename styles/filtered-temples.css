@@ -1,12 +1,5 @@
 :root {
   color-scheme: light;
-  --ink: #19332f;
-  --ink-soft: #52645f;
-  --blue: #001057;
-  --paper: #fbfaf7;
-  --white: #fff;
-  --line: #e5e8e1;
-  --mustard: #e8c98e;
   font-family: "DM Sans", sans-serif;
 }
 
@@ -16,13 +9,13 @@
 
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--ink);
+  background: #fbfaf7;
+  color: #19332f;
 }
 
 .site-header {
-  background: var(--blue);
-  color: var(--white);
+  background: #001057;
+  color: #ffffff;
   box-shadow: 0 3px 14px #122e2926;
 }
 
@@ -38,7 +31,7 @@ body {
 }
 
 .brand {
-  color: var(--white);
+  color: #ffffff;
   text-decoration: none;
   font-family: "Playfair Display", serif;
   font-weight: 700;
@@ -47,8 +40,8 @@ body {
 
 .menu-toggle {
   border: 0;
-  background: transparent;
-  color: var(--white);
+  background: #ffffff00;
+  color: #ffffff;
   font: inherit;
   font-size: 1.7rem;
   line-height: 1;
@@ -58,7 +51,7 @@ body {
 
 .menu-toggle:focus-visible,
 a:focus-visible {
-  outline: 3px solid var(--mustard);
+  outline: 3px solid #e8c98e;
   outline-offset: 4px;
 }
 
@@ -74,7 +67,7 @@ a:focus-visible {
 }
 
 .primary-navigation a {
-  color: var(--white);
+  color: #ffffff;
   text-decoration: none;
   text-align: center;
   padding: .85rem .7rem;
@@ -103,7 +96,7 @@ main {
 
 .eyebrow {
   margin: 0 0 .35rem;
-  color: #001058;
+  color: #001057;
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .16em;
@@ -113,13 +106,13 @@ main {
 h1 {
   margin: 0;
   font-family: "Playfair Display", serif;
-  color: var(--ink);
+  color: #19332f;
   font-size: clamp(2rem, 9vw, 2.7rem);
   line-height: 1.14;
 }
 
 .intro {
-  color: var(--ink-soft);
+  color: #52645f;
   margin: .6rem 0 0;
   font-size: .95rem;
 }
@@ -133,8 +126,8 @@ h1 {
 figure {
   margin: 0;
   padding: .7rem .7rem .9rem;
-  background: var(--white);
-  border: 1px solid var(--line);
+  background: #ffffff;
+  border: 1px solid #e5e8e1;
   border-radius: .55rem;
   box-shadow: 0 5px 18px #173f380d;
   overflow: hidden;
@@ -163,18 +156,18 @@ figcaption {
 }
 
 figcaption strong {
-  color: var(--ink);
+  color: #19332f;
   font-size: 1.08rem;
 }
 
 figcaption span {
-  color: var(--ink-soft);
+  color: #52645f;
   font-size: .88rem;
 }
 
 .temple-details {
   margin: .2rem 0 0;
-  color: var(--ink-soft);
+  color: #52645f;
   font-size: .83rem;
   line-height: 1.6;
 }
@@ -183,7 +176,7 @@ figcaption span {
   padding: 1.35rem 1rem;
   text-align: center;
   background: #edf1ec;
-  color: var(--ink);
+  color: #19332f;
   font-size: .83rem;
 }
 
@@ -193,11 +186,11 @@ figcaption span {
 
 .footer-divider {
   padding: 0 .25rem;
-  color: var(--ink-soft);
+  color: #52645f;
 }
 
 .last-modified {
-  color: var(--ink-soft);
+  color: #52645f;
   font-size: .77rem;
 }
 
