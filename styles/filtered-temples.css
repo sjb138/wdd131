@@ -6,6 +6,7 @@
   --paper: #fbfaf7;
   --white: #fff;
   --line: #e5e8e1;
+  --mustard: #e8c98e;
   font-family: "DM Sans", sans-serif;
 }
 
@@ -57,7 +58,7 @@ body {
 
 .menu-toggle:focus-visible,
 a:focus-visible {
-  outline: 3px solid #e8c98e;
+  outline: 3px solid var(--mustard);
   outline-offset: 4px;
 }
 
@@ -192,7 +193,7 @@ figcaption span {
 
 .footer-divider {
   padding: 0 .25rem;
-  color: #787a90;
+  color: var(--ink-soft);
 }
 
 .last-modified {
